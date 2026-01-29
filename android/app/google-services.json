@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "722851419790",
+    "project_id": "parallaxischat",
+    "storage_bucket": "parallaxischat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:722851419790:android:4e3895f552953b4e4a1bdf",
+        "android_client_info": {
+          "package_name": "com.parallaxis.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjSk3vfcKh4og6CjtUEevDubrSm97Te6g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:722851419790:android:5a2fdd1f46503c684a1bdf",
+        "android_client_info": {
+          "package_name": "com.parallaxischat.rnbeta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjSk3vfcKh4og6CjtUEevDubrSm97Te6g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
